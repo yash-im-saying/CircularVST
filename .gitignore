@@ -1,0 +1,12 @@
+build/
+out/
+tools/
+.vs/
+*.user
+*.pdb
+*.ilk
+*.exp
+*.lib
+_deps/
+CMakeUserPresets.json
+.DS_Store
